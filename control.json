@@ -1,0 +1,12 @@
+{
+  "players": {},
+  "switches": {
+    "client": true,
+    "red": true
+  },
+  "announcement": {
+    "id": "",
+    "text": ""
+  },
+  "minVersion": ""
+}
