@@ -3,8 +3,8 @@
     "52ed8c42b3292f528fcbce2eaaa21bd59841859d87495fa455c55420239ce603": "red"
   },
   "switches": {
-    "client": false,
-    "red": false
+    "client": true,
+    "red": true
   },
   "announcement": {
     "id": "",
