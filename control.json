@@ -16,7 +16,8 @@
     "1fc0b5c0325a64310333b11c981ee9e3f4fa879e0c92b08aefd903594efafa34": "client",
     "574d411f0bed5c73023efe370b6b8d05d461d43b02498cf124fb04e06a993f7b": "client",
     "04a9a5717db0522565816461f85b6e97911e819d14c3f606e17d6fa523a5bd1d": "client",
-    "4d94f182b9eb0bf19c341fa5e5b1e3537d03759f7001488ceb6b2e7b087618a6": "client"
+    "4d94f182b9eb0bf19c341fa5e5b1e3537d03759f7001488ceb6b2e7b087618a6": "client",
+    "8605cfb3d62f58bfcc1ba5c11fa6f2e4a5a882499bae853e88e25a3408dcba7f": "client"
   },
   "switches": {
     "client": true,
