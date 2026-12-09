@@ -24,8 +24,8 @@
     "red": true
   },
   "announcement": {
-    "id": "mxfp9m9m",
-    "text": "407 0.1.107 is out. Update in the 407 launcher now: older versions stop working in 30 minutes."
+    "id": "mxfpfjmd",
+    "text": "Don't update to 407 0.1.107 yet, it has a bug. Stay on your version; a fixed update is coming shortly."
   },
   "minVersion": ""
 }
