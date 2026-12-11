@@ -20,7 +20,8 @@
     "8605cfb3d62f58bfcc1ba5c11fa6f2e4a5a882499bae853e88e25a3408dcba7f": "client",
     "812250c99e6f2f62208989489e45b0bf8da65110faa9e43acf7d5d1c442d790c": "client",
     "45e7a055008c15d2bc3a878a3d21775d731d36af80fc4610887dfc55d97425b6": "client",
-    "be75363477696331bbae3ac92a03ab7915f65f8858b436fb5f4cce19a395a3b8": "client"
+    "be75363477696331bbae3ac92a03ab7915f65f8858b436fb5f4cce19a395a3b8": "client",
+    "9b1e2a05eef29c1a0a64b497cb39ce9039c004b1b607a99cc0a5094226319c3a": "client"
   },
   "switches": {
     "client": true,
